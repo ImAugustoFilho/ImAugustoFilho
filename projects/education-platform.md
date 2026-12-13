@@ -4,13 +4,15 @@ SaaS used by Chilean schools: academic records, enrollment, class diaries, grade
 regulatory reporting. It replaces the academic module of a legacy Laravel ERP, one piece
 at a time, while both systems keep running.
 
-**Apr 2026 – present · front-end technical lead, AI assistant author**
+**Apr 2026 – present · technical lead (front end and back end), AI assistant author**
 
-## What I built
+## What I do
 
-- **One design system for the whole front end:** brought four developers onto a shared
-  component library, rewrote the screens that didn't follow it, and authored every
-  standardization change in the repository.
+- **Lead the team:** I run the dailies, set the architecture and make the major
+  technical decisions for both the front end and the back end.
+- **Main author of the code:** 56% of the live front end and 38% of the back end.
+- **One design system for the whole front end:** brought the team onto a shared
+  component library, now used across 255 screens.
 - **The AI assistant**, on Anthropic's Claude API, written directly on the SDK: it
   answers questions about the school's data, guides users to the right screen, and
   proposes changes that the user confirms before anything is saved.

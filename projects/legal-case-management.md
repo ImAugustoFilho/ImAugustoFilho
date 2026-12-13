@@ -3,8 +3,8 @@
 Internal system for a Chilean law firm that handles debt collection: client portfolios,
 lawsuits, work orders and the vehicle registry data used to locate assets.
 
-**Sep 2026 – present · main author** — about 84% of the live back-end code and 96% of the
-front-end code, by git blame.
+**Sep 2026 – present · technical lead and main author** — I lead the project and wrote
+about 84% of the live back-end code and 96% of the front-end code, by git blame.
 
 ## What I built
 
