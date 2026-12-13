@@ -4,7 +4,7 @@ A platform where professionals back each achievement with evidence and have it v
 so employers can trust what they read. From the verified profile it generates resumes,
 cover letters and application packages.
 
-**Nov 2025 – Mar 2026 · sole author, end to end** — about 39,000 lines, 146 REST endpoints,
+**2026 · personal project, sole author** — about 39,000 lines, 146 REST endpoints,
 62 entities and 24 pages, from the API contract to the deployed app.
 
 ## What I built

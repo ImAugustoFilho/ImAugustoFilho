@@ -19,7 +19,7 @@ and exactly which parts I built. I'm happy to walk through the code live in an i
 |---|---|---|---|
 | [K-12 education platform](projects/education-platform.md) | SaaS used by Chilean schools, replacing a legacy ERP module by module | Technical lead, front end and back end · built the AI assistant and its evaluation suite | NestJS · Angular 21 · PostgreSQL · Claude API |
 | [Legal case management](projects/legal-case-management.md) | Internal system for a Chilean law firm: debt-collection portfolios, cases, work orders | Technical lead and main author, back end and front end | NestJS · Prisma · Angular 21 · PostgreSQL |
-| [PRUVO](projects/pruvo.md) | Verified professional profiles: claims backed by evidence, reviewed by peers | Sole author, end to end | NestJS · TypeORM · Next.js · React · PostgreSQL |
+| [PRUVO](projects/pruvo.md) | Verified professional profiles: claims backed by evidence, reviewed by peers | Sole author · personal project | NestJS · TypeORM · Next.js · React · PostgreSQL |
 | [E-commerce payments and shipping](projects/ecommerce-payments-shipping.md) | Online store for a supplement brand: bank checkout and courier automation | Integration developer | PHP · WordPress · WooCommerce |
 | [Spuro](projects/spuro.md) | Personal life organizer: nutrition, finances, documents, training | Sole author · personal project | NestJS · Prisma · Angular 21 · Android |
 
