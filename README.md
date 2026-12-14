@@ -5,7 +5,7 @@
 12 years building production software. Santiago, Chile (UTC-3) · open to remote, any time zone.
 Portuguese (native) · Spanish (fluent) · English (B2).
 
-[LinkedIn](https://linkedin.com/in/augusto-filho)
+[LinkedIn](https://linkedin.com/in/imaugustofilho)
 
 ---
 
